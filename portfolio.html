@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mirzaolimov Muhammadqodir | Backend Developer</title>
+  <meta name="description" content="Backend dasturchi. Node.js, Express, MongoDB, REST API, Cloud. Sifatli va zamonaviy veb yechimlar."/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="dark-mode">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Muhammadqodir</a>
+      
+      <div class="nav-menu">
+        <div class="btn-wrapper">
+          <a href="#services" class="btn nav-btn">
+            <span class="btn-letter">X</span><span class="btn-letter">i</span><span class="btn-letter">z</span><span class="btn-letter">m</span><span class="btn-letter">a</span><span class="btn-letter">t</span><span class="btn-letter">l</span><span class="btn-letter">a</span><span class="btn-letter">r</span>
+          </a>
+        </div>
+        <div class="btn-wrapper">
+          <a href="#portfolio" class="btn nav-btn">
+            <span class="btn-letter">L</span><span class="btn-letter">o</span><span class="btn-letter">y</span><span class="btn-letter">i</span><span class="btn-letter">h</span><span class="btn-letter">a</span><span class="btn-letter">l</span><span class="btn-letter">a</span><span class="btn-letter">r</span>
+          </a>
+        </div>
+        <div class="btn-wrapper">
+          <a href="#contact" class="btn nav-btn" id="contact-menu-btn">
+            <span class="btn-letter">A</span><span class="btn-letter">l</span><span class="btn-letter">o</span><span class="btn-letter">q</span><span class="btn-letter">a</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-controls">
+        <button id="theme-toggle">Dark Mode</button>
+        <select id="lang-select">
+          <option value="uz">UZ</option>
+          <option value="en">EN</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 id="greeting">Salom, men <span>Mirzaolimov Muhammadqodir</span></h1>
+        <h2 id="role">Backend Dasturchi</h2>
+        <p id="intro">
+          Veb-saytlar yaratish. JavaScript va zamonaviy frameworklar bilan tajribam bor. Har bir loyihada sifatli va foydalanuvchilarga qulay yechimlar yaratishga intilaman.
+        </p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn primary">Loyihalar</a>
+          <a href="#contact" class="btn secondary">Bog‘lanish</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://i.postimg.cc/gnNHNRF2/photo.jpg" alt="Mirzaolimov Muhammadqodir" id="profile-photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title" id="about-title">Men haqimda</h2>
+      <div class="about-content">
+        <p id="about-text-1">
+          Dasturlash sohasida doimiy o'rganish va rivojlanish muhim deb hisoblayman. Yangi texnologiyalar va eng yaxshi amaliyotlar bilan tanishib turaman. Responsive dizayn, API integratsiyasi va zamonaviy veb standartlari bo'yicha bilimlarimni muntazam yangilab boraman.
+        </p>
+        <p id="about-text-2">
+          Mijozlar bilan hamkorlik qilish va ularning g'oyalarini hayotga tatbiq etish menga katta quvonch bag'ishlaydi. Har bir loyihani o'ziga xos yondashuv bilan amalga oshiraman va eng yaxshi natijaga erishish uchun harakat qilaman. Agar sizda qiziq loyiha g'oyasi bo'lsa, men bilan bog'laning!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title" id="services-title">Xizmatlarim</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-code"></i>
+          <h3>Backend Development</h3>
+          <p class="service-desc hidden">Node.js, Express, REST API, JWT autentifikatsiyasi. To'liq backend tizimlar yaratish, API integratsiyasi.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-database"></i>
+          <h3>Ma'lumotlar bazasi</h3>
+          <p class="service-desc hidden">MongoDB, PostgreSQL, Redis, optimallashtirish. Ma'lumotlar bazasi dizayni va boshqarish.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-cloud"></i>
+          <h3>Cloud & Deployment</h3>
+          <p class="service-desc hidden">Vercel, Render, AWS, Docker, CI/CD. Loyihalarni cloud ga joylashtirish va avtomatlashtirish.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Xavfsizlik</h3>
+          <p class="service-desc hidden">Input validation, rate limiting, HTTPS, CORS. Loyihalarni xavfsiz qilish va himoya qilish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section-title" id="portfolio-title">Mening loyihalarim</h2>
+      
+      <!-- GLASSMORPHISM OYNA -->
+      <div class="glass-portfolio-window">
+        <div class="glass-inner">
+          
+          <!-- 3D CAROUSEL -->
+          <div class="inner" style="--quantity: 4;">
+            
+            <!-- LOYIHA 1 -->
+            <div class="card" style="--index: 0; --color-card: 0, 255, 204;">
+              <div class="img" style="background-image: url('https://i.postimg.cc/3x7vZ7kP/project1.jpg');"></div>
+              <div class="card-overlay">
+                <h3>Online Do'kon</h3>
+                <p>Node.js + MongoDB</p>
+                <a href="#" class="btn small">Ko‘rish</a>
+              </div>
+              <div class="always-visible">
+                <i class="fas fa-sync-alt rotating-icon"></i>
+                <span class="modern-text">Zamonaviy E-commerce</span>
+              </div>
+            </div>
+
+            <!-- LOYIHA 2 -->
+            <div class="card" style="--index: 1; --color-card: 255, 107, 107;">
+              <div class="img" style="background-image: url('https://i.postimg.cc/0jZ5J3kP/project2.jpg');"></div>
+              <div class="card-overlay">
+                <h3>Blog Platform</h3>
+                <p>Next.js + Prisma</p>
+                <a href="#" class="btn small">Ko‘rish</a>
+              </div>
+              <div class="always-visible">
+                <i class="fas fa-sync-alt rotating-icon"></i>
+                <span class="modern-text">Dinamik Blog</span>
+              </div>
+            </div>
+
+            <!-- LOYIHA 3 -->
+            <div class="card" style="--index: 2; --color-card: 255, 206, 86;">
+              <div class="img" style="background-image: url('https://i.postimg.cc/5y7vZ7kP/project3.jpg');"></div>
+              <div class="card-overlay">
+                <h3>Chat Bot</h3>
+                <p>WebSocket + Redis</p>
+                <a href="#" class="btn small">Ko‘rish</a>
+              </div>
+              <div class="always-visible">
+                <i class="fas fa-sync-alt rotating-icon"></i>
+                <span class="modern-text">AI Chat</span>
+              </div>
+            </div>
+
+            <!-- LOYIHA 4 -->
+            <div class="card" style="--index: 3; --color-card: 138, 43, 226;">
+              <div class="img" style="background-image: url('https://i.postimg.cc/3x7vZ7kP/project4.jpg');"></div>
+              <div class="card-overlay">
+                <h3>Task Manager</h3>
+                <p>Express + React</p>
+                <a href="#" class="btn small">Ko‘rish</a>
+              </div>
+              <div class="always-visible">
+                <i class="fas fa-sync-alt rotating-icon"></i>
+                <span class="modern-text">Task Tizim</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <p class="portfolio-note">Hover qiling — kartalar va oyna yorqinlashadi!</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title" id="contact-title">Bog‘lanish</h2>
+      
+      <div class="contact-iso-wrapper">
+        <div class="card">
+
+          <!-- EMAIL -->
+          <ul>
+            <li class="iso-pro">
+              <a href="mailto:mirzaolimovinfinity@gmail.com" target="_blank">
+                <svg class="svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
+                </svg>
+                <span class="text">mirzaolimovinfinity@gmail.com</span>
+              </a>
+              <span></span><span></span><span></span>
+            </li>
+
+            <!-- TELEGRAM -->
+            <li class="iso-pro">
+              <a href="https://t.me/Infinity_x7" target="_blank">
+                <svg class="svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M11.944 0C5.361 0 0 5.361 0 11.943C0 18.526 5.361 24 11.944 24C18.526 24 24 18.526 24 11.943C24 5.361 18.526 0 11.944 0ZM18.081 8.071L15.927 17.763C15.927 17.763 15.556 18.848 14.421 18.201L9.255 14.417L7.048 13.542C7.048 13.542 6.593 13.355 6.556 13.001C6.519 12.647 7.085 12.423 7.085 12.423L16.815 8.571C16.815 8.571 17.535 8.237 17.237 8.571C16.939 8.905 16.296 9.201 16.296 9.201L8.778 13.763L5.778 12.763C5.778 12.763 5.148 12.496 5.148 12.048C5.148 11.6 5.889 11.333 5.889 11.333L17.889 6.763C17.889 6.763 18.778 6.496 18.081 8.071Z"/>
+                </svg>
+                <span class="text">@Infinity_x7</span>
+              </a>
+              <span></span><span></span><span></span>
+            </li>
+
+            <!-- PHONE -->
+            <li class="iso-pro">
+              <a href="tel:+998200125900">
+                <svg class="svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.62 10.79C8.06 13.59 10.41 15.94 13.21 17.38L15.41 15.18C15.68 14.91 16.08 14.82 16.43 14.94C17.55 15.31 18.76 15.51 20 15.51C20.55 15.51 21 15.96 21 16.51V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"/>
+                </svg>
+                <span class="text">+998 20 012 5900</span>
+              </a>
+              <span></span><span></span><span></span>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEFT SIDE CONTACT ICONS (Hidden by default) -->
+  <div class="left-contact-icons hidden">
+    <a href="mailto:mirzaolimovinfinity@gmail.com" class="left-icon">
+      <i class="fas fa-envelope"></i>
+    </a>
+    <a href="https://t.me/Infinity_x7" target="_blank" class="left-icon">
+      <i class="fab fa-telegram-plane"></i>
+    </a>
+    <a href="tel:+998200125900" class="left-icon">
+      <i class="fas fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Mirzaolimov Muhammadqodir | Barcha huquqlar himoyalangan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
